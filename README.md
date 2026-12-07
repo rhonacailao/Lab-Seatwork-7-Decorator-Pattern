@@ -40,3 +40,6 @@ Interface Consistency: All components (basic coffee and additions) should share 
    Implementation:
    getDescription(): returns wrappedCoffee.getDescription() + ", Caramel Syrup"
    getCost(): returns wrappedCoffee.getCost() + ₱ 40.00
+
+## UML Diagram
+![Decorator_UML.png](Decorator_UML.png)
