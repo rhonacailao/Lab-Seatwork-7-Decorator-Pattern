@@ -13,7 +13,7 @@ public class CaramelSyrup implements CoffeeDecorator{
 
     @Override
     public double getCost() {
-        return wrappedCoffee.getCost() + 0.5;
+        return wrappedCoffee.getCost() + 40.00;
     }
 
     public Coffee getWrappedCoffee(Coffee wrappedCoffee){
