@@ -1,7 +1,7 @@
 abstract class  CoffeeDecorator implements Coffee {
     protected Coffee wrappedCoffee;
-    public CoffeeDecorator(Coffee decoratedCoffee) {
-        this.wrappedCoffee = decoratedCoffee;
+    public CoffeeDecorator(Coffee wrappedCoffee) {
+        this.wrappedCoffee = wrappedCoffee;
     }
     public String getDescription() {
         return wrappedCoffee.getDescription();
