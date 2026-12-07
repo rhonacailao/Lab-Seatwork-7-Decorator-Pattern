@@ -1,8 +1,6 @@
-public class WhippedCream implements CoffeeDecorator {
-    private final Coffee wrappedCoffee;
+public class WhippedCream extends CoffeeDecorator {
     public WhippedCream(Coffee wrappedCoffee) {
-        super();
-        this.wrappedCoffee = wrappedCoffee;
+        super(wrappedCoffee);
     }
 
     @Override
@@ -13,10 +11,5 @@ public class WhippedCream implements CoffeeDecorator {
     @Override
     public double getCost() {
         return wrappedCoffee.getCost() + 15.00;
-    }
-
-    @Override
-    public Coffee getWrappedCoffee(Coffee wrappedCoffee) {
-        return wrappedCoffee;
     }
 }
